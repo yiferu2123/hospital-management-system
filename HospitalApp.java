@@ -1,6 +1,5 @@
 // HOSPITAL MANAGEMENT SYSTEM - ALL-IN-ONE JAVA FILE
-// This file combines the main menu, patient registration, doctor selection, and appointment booking in a single Java application.
-// Make sure you have MySQL running and the JDBC driver in your classpath.
+// This file combines the main menu, patient registration, doctor selection, and appointment booking in a single Java application
 
 import java.awt.*;
 import java.sql.*;
